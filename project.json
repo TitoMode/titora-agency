@@ -1,0 +1,27 @@
+{
+  "overview": "TITORA is a premium, dark-themed SaaS-style landing site for a high-end digital agency. Built for conversion, it showcases automation systems, growth services, and digital infrastructure with glassmorphism design, animated dashboards, and strong CTAs targeting business owners, creators, and startups.",
+  "features": [
+    "Hero section with animated SaaS dashboard preview",
+    "4 service system cards with hover animations",
+    "4-step process timeline",
+    "Stats and testimonials proof section",
+    "Interactive mock dashboard with charts",
+    "Contact form with WhatsApp CTA",
+    "Sticky navbar with mobile hamburger menu",
+    "Glassmorphism + glow effects throughout",
+    "Fully mobile-responsive design",
+    "Smooth scroll and fade-in animations"
+  ],
+  "category": "landing-page",
+  "tags": [
+    "agency",
+    "saas",
+    "dark-theme",
+    "glassmorphism",
+    "conversion",
+    "landing-page",
+    "premium",
+    "mobile-first"
+  ],
+  "last_updated": "2026-04-10T10:56:00.031Z"
+}
